@@ -4,7 +4,7 @@
 
 Turn your phone into a wireless motion-sensing controller for your PC. Pair the `Motion PController` mobile app with this desktop companion to drive games, navigate Windows, and use the phone as a touchpad, air mouse, media remote, numeric keypad, or full Xbox 360 gamepad, all over your local Wi-Fi network.
 
-No PC app at hand? On Android the mobile app also has a **Bluetooth mode**: the phone pairs as a Bluetooth mouse, keyboard and media remote with Windows, macOS, iPad, Android tablets and TVs. See [Bluetooth mode](#bluetooth-mode-android-no-pc-app).
+No PC app at hand? On Android the mobile app also has an experimental **Bluetooth mode**: the phone pairs as a Bluetooth mouse, keyboard and media remote with Windows, macOS, iPad, Android tablets and TVs. See [Bluetooth mode](#bluetooth-mode-android-no-pc-app).
 
 ## Features
 
@@ -40,17 +40,17 @@ No PC app at hand? On Android the mobile app also has a **Bluetooth mode**: the 
 
 > ⚠️ Use a phone strap for every motion control. A dropped or flung phone can break or hurt someone.
 
-### Bluetooth mode (Android, no PC app)
+### Bluetooth mode (Android, no PC app, experimental)
 
 1. In the mobile app, tap **Bluetooth mode**. The phone becomes visible for pairing and shows its Bluetooth name.
 2. On the computer, tablet or TV, open Bluetooth settings and pair with that name.
 3. Pick the computer type (**Windows** or **macOS / iPad**) so touchpad gestures send the matching shortcuts (Task View / Mission Control, show desktop, app switcher, virtual desktops / Spaces, zoom).
 
-Touchpad, Air Mouse, Media and Numpad work over Bluetooth. Gamepad and the motion controllers need this desktop app over Wi-Fi. Requires Android 9 or later; some phone makers disable the Bluetooth HID profile.
+Touchpad, Air Mouse, Media and Numpad work over Bluetooth. Gamepad and the motion controllers need this desktop app over Wi-Fi. Requires Android 9 or later; some phone makers disable the Bluetooth HID profile. Bluetooth mode is experimental: behaviour can differ between phones and hosts.
 
 ## Modes
 
-| Mode | Wi-Fi (this app) | Bluetooth (Android) |
+| Mode | Wi-Fi (this app) | Bluetooth (Android, experimental) |
 | --- | --- | --- |
 | Touchpad (gestures, keyboard input) | ✓ | ✓ |
 | Air mouse | ✓ | ✓ |
