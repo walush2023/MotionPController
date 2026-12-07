@@ -2,7 +2,7 @@
 
 ![image](https://github.com/walush2023/MotionPController/blob/master/icon/logo.jpg)
 
-Turn your phone into a wireless motion-sensing controller for your PC. Pair the `Motion PController` mobile app with this desktop companion to drive games, navigate Windows, and use the phone as a touchpad, air mouse, media remote, numeric keypad, or full Xbox 360 gamepad, all over your local Wi-Fi network.
+Turn your phone into a wireless motion-sensing controller for your computer (Windows, macOS, Linux). Pair the `Motion PController` mobile app with this desktop companion to drive games, navigate Windows, and use the phone as a touchpad, air mouse, media remote, numeric keypad, or full Xbox 360 gamepad, all over your local Wi-Fi network.
 
 No PC app at hand? On Android the mobile app also has an experimental **Bluetooth mode**: the phone pairs as a Bluetooth mouse, keyboard and media remote with Windows, macOS, iPad, Android tablets and TVs. See [Bluetooth mode](#bluetooth-mode-android-no-pc-app).
 
@@ -22,9 +22,13 @@ No PC app at hand? On Android the mobile app also has an experimental **Bluetoot
 
 ### Installation
 
-1. Install the **ViGEmBus driver**, required for the virtual Xbox 360 controller. Download the latest installer from [ViGEmBus releases](https://github.com/nefarius/ViGEmBus/releases/latest). The desktop app prompts you to install it on first launch if it is missing.
-2. Download the pre-built, signed Windows 10/11 binaries from the [latest release](https://github.com/walush2023/MotionPController/releases/latest). If Windows SmartScreen shows "Windows protected your PC", click **More info** and **Run anyway**.
-3. Install the **Motion PController** mobile app:
+1. Download **Motion PController Desktop 3** from the [latest release](https://github.com/walush2023/MotionPController/releases/latest):
+   - **Windows 10/11**: `…_x64-setup.exe`. If SmartScreen shows "Windows protected your PC", click **More info** and **Run anyway**. Gamepad and motion modes need the [ViGEmBus driver](https://github.com/nefarius/ViGEmBus/releases/latest); the app shows the link if it is missing.
+   - **macOS 11+** (Apple silicon and Intel): `…_universal.dmg`, signed and notarized. Allow the app in *System Settings › Privacy & Security › Accessibility*. Gamepad and motion modes are not available on macOS yet.
+   - **Linux**: `.deb` / `.rpm` (sets up `/dev/uinput` access; log out and in once) or the `.AppImage`.
+
+   Version 3 is a rewrite in Rust + Tauri. The C# source in this repository is the previous Windows-only version (v2.0).
+2. Install the **Motion PController** mobile app:
    - Android: [Google Play](https://play.google.com/store/apps/details?id=com.walush.motion_pcontroller)
    - iPhone / iPad: [App Store](https://apps.apple.com/app/id6447354433)
 
